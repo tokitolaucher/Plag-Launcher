@@ -269,7 +269,7 @@ As próximas atualizações podem incluir:
 - Zalith Launcher 2 — Projeto-base.
 - PojavLauncher — Projeto relacionado à execução de Minecraft Java no Android.
 - Comunidade de desenvolvimento — Referências e contribuições.
-
+- Cryogenic Launcher - Projeto do RussoViller 
 Todos os projetos e componentes de terceiros mantêm seus respectivos créditos.
 
 15. Licença

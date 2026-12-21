@@ -1,7 +1,7 @@
 PLAG LAUNCHER
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PLAG_LAUNCHER-r0.0.1-white?style=for-the-badge&logo=android&logoColor=black" />
+  <img src="https://img.shields.io/badge/PLAG_LAUNCHER-r0.2.1-white?style=for-the-badge&logo=android&logoColor=black" />
   <img src="https://img.shields.io/badge/MINECRAFT-JAVA-3C8527?style=for-the-badge" />
 </p><p align="center">
   <strong>YOUR MINECRAFT. YOUR EXPERIENCE.</strong>
